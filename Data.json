@@ -21360,7 +21360,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\": {\"baseData\": {\"f\": {\"properties\": {\"f\": {\"AllLegendaryModChallengesMet\": 4,\"AllModTypes\": 4,\"AssistABS\": 4,\"AssistDamage\": 4,\"AssistDrivingLine\": 4,\"AssistFriction\": 4,\"AssistRewind\": 4,\"AssistSTM\": 4,\"AssistSteering\": 4,\"AssistSuperEasy\": 4,\"AssistTCS\": 4,\"AssistTransmission\": 4,\"BaseBonusCreditsFromCards\": 4,\"CameraId\": 4,\"CarClassId\": 4,\"CarCollectionTierId\": 4,\"CarCollectionValue\": 4,\"CarCountryId\": 4,\"CarDivisionId\": 4,\"CarDrivetrainId\": 4,\"CarEnginePlacementId\": 4,\"CarId\": 4,\"CarRegionId\": 4,\"CarYear\": 4,\"Card1Id\": 4,\"Card1Rarity\": 4,\"Card1Type\": 4,\"Card2Id\": 4,\"Card2Rarity\": 4,\"Card2Type\": 4,\"Card3Id\": 4,\"Card3Rarity\": 4,\"Card3Type\": 4,\"CardsUsed\": 4,\"CareerChampionshipId\": 4,\"CareerRaceId\": 4,\"CareerSeriesId\": 4,\"CarsPassed\": 4,\"ChallengeSet0\": 4,\"ChallengeSet1\": 4,\"ChallengeSet2\": 4,\"ChallengeSet3\": 4,\"ChallengeSet4\": 4,\"ChallengeSet5\": 4,\"ChallengeSet6\": 4,\"ChallengeSet7\": 4,\"ChallengeSet8\": 4,\"ChallengeSet9\": 4,\"DidMarshall\": 4,\"DidSpectate\": 4,\"DifficultyLevelId\": 4,\"DistanceDriftedMeters\": 4,\"DistanceDrivenMeters\": 4,\"DistanceLedMeters\": 4,\"DriverLevel\": 4,\"EndCondition\": 4,\"EnvironmentId\": 4,\"FamilyBodyId\": 4,\"FamilyModeId\": 4,\"Finished\": 4,\"GameMode\": 4,\"GameTypePreset\": 4,\"HadQuickstops\": 4,\"HopperCategoryId\": 4,\"HopperId\": 4,\"HopperIsDivision\": 4,\"IsMultiplayer\": 4,\"ManufacturerId\": 4,\"NoAssistsUsed\": 4,\"NumPerfectDrafts\": 4,\"NumPerfectDrifts\": 4,\"NumPerfectPasses\": 4,\"NumPerfectTurns\": 4,\"NumberOfOpponents\": 4,\"Place\": 4,\"RaceLength\": 4,\"RivalEventId\": 4,\"ScoringType\": 4,\"ShowcaseEventId\": 4,\"StartType\": 4,\"StartedLast\": 4,\"TrackCountryId\": 4,\"TrackId\": 4,\"TrackLength\": 4,\"TrackRegionId\": 4,\"TrackScenario\": 4,\"UsedAssists\": 4,\"UserLevel\": 4,\"WeatherConditionId\": 4,\"WeatherConditionsSeen\": 4}},\"measurements\": {\"f\": {\"BestLapScore\": 6,\"CreditMultiplierFromCards\": 6,\"TimeInSeconds\": 6,\"TopSpeed\": 6}}}}}"
+     "Replacement": "{\"f\": {\"baseData\": {\"f\": {\"properties\": {\"f\": {\"AllLegendaryModChallengesMet\": 4,\"AllModTypes\": 4,\"AssistABS\": 4,\"AssistDamage\": 4,\"AssistDrivingLine\": 4,\"AssistFriction\": 4,\"AssistRewind\": 4,\"AssistSTM\": 4,\"AssistSteering\": 4,\"AssistSuperEasy\": 4,\"AssistTCS\": 4,\"AssistTransmission\": 4,\"BaseBonusCreditsFromCards\": 4,\"CameraId\": 4,\"CarClassId\": 4,\"CarCollectionTierId\": 4,\"CarCollectionValue\": 4,\"CarCountryId\": 4,\"CarDivisionId\": 4,\"CarDrivetrainId\": 4,\"CarEnginePlacementId\": 4,\"CarId\": 4,\"CarRegionId\": 4,\"CarYear\": 4,\"Card1Id\": 4,\"Card1Rarity\": 4,\"Card1Type\": 4,\"Card2Id\": 4,\"Card2Rarity\": 4,\"Card2Type\": 4,\"Card3Id\": 4,\"Card3Rarity\": 4,\"Card3Type\": 4,\"CardsUsed\": 4,\"CareerChampionshipId\": 4,\"CareerRaceId\": 4,\"CareerSeriesId\": 4,\"CarsPassed\": 4,\"ChallengeSet0\": 4,\"ChallengeSet1\": 4,\"ChallengeSet2\": 4,\"ChallengeSet3\": 4,\"ChallengeSet4\": 4,\"ChallengeSet5\": 4,\"ChallengeSet6\": 4,\"ChallengeSet7\": 4,\"ChallengeSet8\": 4,\"ChallengeSet9\": 4,\"DidMarshall\": 4,\"DidSpectate\": 4,\"DifficultyLevelId\": 4,\"DistanceDriftedMeters\": 4,\"DistanceDrivenMeters\": 4,\"DistanceLedMeters\": 4,\"DriverLevel\": 4,\"EndCondition\": 4,\"EnvironmentId\": 4,\"FamilyBodyId\": 4,\"FamilyModeId\": 4,\"Finished\": 4,\"GameMode\": 4,\"GameTypePreset\": 4,\"HadQuickstops\": 4,\"HopperCategoryId\": 4,\"HopperId\": 4,\"HopperIsDivision\": 4,\"IsMultiplayer\": 4,\"ManufacturerId\": 4,\"NoAssistsUsed\": 4,\"NumPerfectDrafts\": 4,\"NumPerfectDrifts\": 4,\"NumPerfectPasses\": 4,\"NumPerfectTurns\": 4,\"NumberOfOpponents\": 4,\"Place\": 4,\"RaceLength\": 4,\"RivalEventId\": 4,\"ScoringType\": 4,\"ShowcaseEventId\": 4,\"StartType\": 4,\"StartedLast\": 4,\"TrackCountryId\": 4,\"TrackId\": 4,\"TrackLength\": 4,\"TrackRegionId\": 4,\"TrackScenario\": 4,\"UsedAssists\": 4,\"UserLevel\": 4,\"WeatherConditionId\": 4,\"WeatherConditionsSeen\": 4}},\"measurements\": {\"f\": {\"BestLapScore\": 6,\"CreditMultiplierFromCards\": 6,\"TimeInSeconds\": 6,\"TopSpeed\": 6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21377,7 +21377,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\": {\"baseData\": {\"f\": {\"properties\": {\"f\": {\"AllLegendaryModChallengesMet\": 4,\"AllModTypes\": 4,\"AssistABS\": 4,\"AssistDamage\": 4,\"AssistDrivingLine\": 4,\"AssistFriction\": 4,\"AssistRewind\": 4,\"AssistSTM\": 4,\"AssistSteering\": 4,\"AssistSuperEasy\": 4,\"AssistTCS\": 4,\"AssistTransmission\": 4,\"BaseBonusCreditsFromCards\": 4,\"CameraId\": 4,\"CarClassId\": 4,\"CarCollectionTierId\": 4,\"CarCollectionValue\": 4,\"CarCountryId\": 4,\"CarDivisionId\": 4,\"CarDrivetrainId\": 4,\"CarEnginePlacementId\": 4,\"CarId\": 4,\"CarRegionId\": 4,\"CarYear\": 4,\"Card1Id\": 4,\"Card1Rarity\": 4,\"Card1Type\": 4,\"Card2Id\": 4,\"Card2Rarity\": 4,\"Card2Type\": 4,\"Card3Id\": 4,\"Card3Rarity\": 4,\"Card3Type\": 4,\"CardsUsed\": 4,\"CareerChampionshipId\": 4,\"CareerRaceId\": 4,\"CareerSeriesId\": 4,\"CarsPassed\": 4,\"ChallengeSet0\": 4,\"ChallengeSet1\": 4,\"ChallengeSet2\": 4,\"ChallengeSet3\": 4,\"ChallengeSet4\": 4,\"ChallengeSet5\": 4,\"ChallengeSet6\": 4,\"ChallengeSet7\": 4,\"ChallengeSet8\": 4,\"ChallengeSet9\": 4,\"DidMarshall\": 4,\"DidSpectate\": 4,\"DifficultyLevelId\": 4,\"DistanceDriftedMeters\": 4,\"DistanceDrivenMeters\": 4,\"DistanceLedMeters\": 4,\"DriverLevel\": 4,\"EndCondition\": 4,\"EnvironmentId\": 4,\"FamilyBodyId\": 4,\"FamilyModeId\": 4,\"Finished\": 4,\"GameMode\": 4,\"GameTypePreset\": 4,\"HadQuickstops\": 4,\"HopperCategoryId\": 4,\"HopperId\": 4,\"HopperIsDivision\": 4,\"IsMultiplayer\": 4,\"ManufacturerId\": 4,\"NoAssistsUsed\": 4,\"NumPerfectDrafts\": 4,\"NumPerfectDrifts\": 4,\"NumPerfectPasses\": 4,\"NumPerfectTurns\": 4,\"NumberOfOpponents\": 4,\"Place\": 4,\"RaceLength\": 4,\"RivalEventId\": 4,\"ScoringType\": 4,\"ShowcaseEventId\": 4,\"StartType\": 4,\"StartedLast\": 4,\"TrackCountryId\": 4,\"TrackId\": 4,\"TrackLength\": 4,\"TrackRegionId\": 4,\"TrackScenario\": 4,\"UsedAssists\": 4,\"UserLevel\": 4,\"WeatherConditionId\": 4,\"WeatherConditionsSeen\": 4}},\"measurements\": {\"f\": {\"BestLapScore\": 6,\"CreditMultiplierFromCards\": 6,\"TimeInSeconds\": 6,\"TopSpeed\": 6}}}}}"
+     "Replacement": "{\"f\": {\"baseData\": {\"f\": {\"properties\": {\"f\": {\"AllLegendaryModChallengesMet\": 4,\"AllModTypes\": 4,\"AssistABS\": 4,\"AssistDamage\": 4,\"AssistDrivingLine\": 4,\"AssistFriction\": 4,\"AssistRewind\": 4,\"AssistSTM\": 4,\"AssistSteering\": 4,\"AssistSuperEasy\": 4,\"AssistTCS\": 4,\"AssistTransmission\": 4,\"BaseBonusCreditsFromCards\": 4,\"CameraId\": 4,\"CarClassId\": 4,\"CarCollectionTierId\": 4,\"CarCollectionValue\": 4,\"CarCountryId\": 4,\"CarDivisionId\": 4,\"CarDrivetrainId\": 4,\"CarEnginePlacementId\": 4,\"CarId\": 4,\"CarRegionId\": 4,\"CarYear\": 4,\"Card1Id\": 4,\"Card1Rarity\": 4,\"Card1Type\": 4,\"Card2Id\": 4,\"Card2Rarity\": 4,\"Card2Type\": 4,\"Card3Id\": 4,\"Card3Rarity\": 4,\"Card3Type\": 4,\"CardsUsed\": 4,\"CareerChampionshipId\": 4,\"CareerRaceId\": 4,\"CareerSeriesId\": 4,\"CarsPassed\": 4,\"ChallengeSet0\": 4,\"ChallengeSet1\": 4,\"ChallengeSet2\": 4,\"ChallengeSet3\": 4,\"ChallengeSet4\": 4,\"ChallengeSet5\": 4,\"ChallengeSet6\": 4,\"ChallengeSet7\": 4,\"ChallengeSet8\": 4,\"ChallengeSet9\": 4,\"DidMarshall\": 4,\"DidSpectate\": 4,\"DifficultyLevelId\": 4,\"DistanceDriftedMeters\": 4,\"DistanceDrivenMeters\": 4,\"DistanceLedMeters\": 4,\"DriverLevel\": 4,\"EndCondition\": 4,\"EnvironmentId\": 4,\"FamilyBodyId\": 4,\"FamilyModeId\": 4,\"Finished\": 4,\"GameMode\": 4,\"GameTypePreset\": 4,\"HadQuickstops\": 4,\"HopperCategoryId\": 4,\"HopperId\": 4,\"HopperIsDivision\": 4,\"IsMultiplayer\": 4,\"ManufacturerId\": 4,\"NoAssistsUsed\": 4,\"NumPerfectDrafts\": 4,\"NumPerfectDrifts\": 4,\"NumPerfectPasses\": 4,\"NumPerfectTurns\": 4,\"NumberOfOpponents\": 4,\"Place\": 4,\"RaceLength\": 4,\"RivalEventId\": 4,\"ScoringType\": 4,\"ShowcaseEventId\": 4,\"StartType\": 4,\"StartedLast\": 4,\"TrackCountryId\": 4,\"TrackId\": 4,\"TrackLength\": 4,\"TrackRegionId\": 4,\"TrackScenario\": 4,\"UsedAssists\": 4,\"UserLevel\": 4,\"WeatherConditionId\": 4,\"WeatherConditionsSeen\": 4}},\"measurements\": {\"f\": {\"BestLapScore\": 6,\"CreditMultiplierFromCards\": 6,\"TimeInSeconds\": 6,\"TopSpeed\": 6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21394,7 +21394,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\": {\"baseData\": {\"f\": {\"properties\": {\"f\": {\"AllLegendaryModChallengesMet\": 4,\"AllModTypes\": 4,\"AssistABS\": 4,\"AssistDamage\": 4,\"AssistDrivingLine\": 4,\"AssistFriction\": 4,\"AssistRewind\": 4,\"AssistSTM\": 4,\"AssistSteering\": 4,\"AssistSuperEasy\": 4,\"AssistTCS\": 4,\"AssistTransmission\": 4,\"BaseBonusCreditsFromCards\": 4,\"CameraId\": 4,\"CarClassId\": 4,\"CarCollectionTierId\": 4,\"CarCollectionValue\": 4,\"CarCountryId\": 4,\"CarDivisionId\": 4,\"CarDrivetrainId\": 4,\"CarEnginePlacementId\": 4,\"CarId\": 4,\"CarRegionId\": 4,\"CarYear\": 4,\"Card1Id\": 4,\"Card1Rarity\": 4,\"Card1Type\": 4,\"Card2Id\": 4,\"Card2Rarity\": 4,\"Card2Type\": 4,\"Card3Id\": 4,\"Card3Rarity\": 4,\"Card3Type\": 4,\"CardsUsed\": 4,\"CareerChampionshipId\": 4,\"CareerRaceId\": 4,\"CareerSeriesId\": 4,\"CarsPassed\": 4,\"ChallengeSet0\": 4,\"ChallengeSet1\": 4,\"ChallengeSet2\": 4,\"ChallengeSet3\": 4,\"ChallengeSet4\": 4,\"ChallengeSet5\": 4,\"ChallengeSet6\": 4,\"ChallengeSet7\": 4,\"ChallengeSet8\": 4,\"ChallengeSet9\": 4,\"DidMarshall\": 4,\"DidSpectate\": 4,\"DifficultyLevelId\": 4,\"DistanceDriftedMeters\": 4,\"DistanceDrivenMeters\": 4,\"DistanceLedMeters\": 4,\"DriverLevel\": 4,\"EndCondition\": 4,\"EnvironmentId\": 4,\"FamilyBodyId\": 4,\"FamilyModeId\": 4,\"Finished\": 4,\"GameMode\": 4,\"GameTypePreset\": 4,\"HadQuickstops\": 4,\"HopperCategoryId\": 4,\"HopperId\": 4,\"HopperIsDivision\": 4,\"IsMultiplayer\": 4,\"ManufacturerId\": 4,\"NoAssistsUsed\": 4,\"NumPerfectDrafts\": 4,\"NumPerfectDrifts\": 4,\"NumPerfectPasses\": 4,\"NumPerfectTurns\": 4,\"NumberOfOpponents\": 4,\"Place\": 4,\"RaceLength\": 4,\"RivalEventId\": 4,\"ScoringType\": 4,\"ShowcaseEventId\": 4,\"StartType\": 4,\"StartedLast\": 4,\"TrackCountryId\": 4,\"TrackId\": 4,\"TrackLength\": 4,\"TrackRegionId\": 4,\"TrackScenario\": 4,\"UsedAssists\": 4,\"UserLevel\": 4,\"WeatherConditionId\": 4,\"WeatherConditionsSeen\": 4}},\"measurements\": {\"f\": {\"BestLapScore\": 6,\"CreditMultiplierFromCards\": 6,\"TimeInSeconds\": 6,\"TopSpeed\": 6}}}}}"
+     "Replacement": "{\"f\": {\"baseData\": {\"f\": {\"properties\": {\"f\": {\"AllLegendaryModChallengesMet\": 4,\"AllModTypes\": 4,\"AssistABS\": 4,\"AssistDamage\": 4,\"AssistDrivingLine\": 4,\"AssistFriction\": 4,\"AssistRewind\": 4,\"AssistSTM\": 4,\"AssistSteering\": 4,\"AssistSuperEasy\": 4,\"AssistTCS\": 4,\"AssistTransmission\": 4,\"BaseBonusCreditsFromCards\": 4,\"CameraId\": 4,\"CarClassId\": 4,\"CarCollectionTierId\": 4,\"CarCollectionValue\": 4,\"CarCountryId\": 4,\"CarDivisionId\": 4,\"CarDrivetrainId\": 4,\"CarEnginePlacementId\": 4,\"CarId\": 4,\"CarRegionId\": 4,\"CarYear\": 4,\"Card1Id\": 4,\"Card1Rarity\": 4,\"Card1Type\": 4,\"Card2Id\": 4,\"Card2Rarity\": 4,\"Card2Type\": 4,\"Card3Id\": 4,\"Card3Rarity\": 4,\"Card3Type\": 4,\"CardsUsed\": 4,\"CareerChampionshipId\": 4,\"CareerRaceId\": 4,\"CareerSeriesId\": 4,\"CarsPassed\": 4,\"ChallengeSet0\": 4,\"ChallengeSet1\": 4,\"ChallengeSet2\": 4,\"ChallengeSet3\": 4,\"ChallengeSet4\": 4,\"ChallengeSet5\": 4,\"ChallengeSet6\": 4,\"ChallengeSet7\": 4,\"ChallengeSet8\": 4,\"ChallengeSet9\": 4,\"DidMarshall\": 4,\"DidSpectate\": 4,\"DifficultyLevelId\": 4,\"DistanceDriftedMeters\": 4,\"DistanceDrivenMeters\": 4,\"DistanceLedMeters\": 4,\"DriverLevel\": 4,\"EndCondition\": 4,\"EnvironmentId\": 4,\"FamilyBodyId\": 4,\"FamilyModeId\": 4,\"Finished\": 4,\"GameMode\": 4,\"GameTypePreset\": 4,\"HadQuickstops\": 4,\"HopperCategoryId\": 4,\"HopperId\": 4,\"HopperIsDivision\": 4,\"IsMultiplayer\": 4,\"ManufacturerId\": 4,\"NoAssistsUsed\": 4,\"NumPerfectDrafts\": 4,\"NumPerfectDrifts\": 4,\"NumPerfectPasses\": 4,\"NumPerfectTurns\": 4,\"NumberOfOpponents\": 4,\"Place\": 4,\"RaceLength\": 4,\"RivalEventId\": 4,\"ScoringType\": 4,\"ShowcaseEventId\": 4,\"StartType\": 4,\"StartedLast\": 4,\"TrackCountryId\": 4,\"TrackId\": 4,\"TrackLength\": 4,\"TrackRegionId\": 4,\"TrackScenario\": 4,\"UsedAssists\": 4,\"UserLevel\": 4,\"WeatherConditionId\": 4,\"WeatherConditionsSeen\": 4}},\"measurements\": {\"f\": {\"BestLapScore\": 6,\"CreditMultiplierFromCards\": 6,\"TimeInSeconds\": 6,\"TopSpeed\": 6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21411,7 +21411,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\" :{\"baseData\" :{\"f\": {\"properties\": {\"f\": {\"ChallengeSet0\": 4,\"ChallengeSet1\": 4,\"ChallengeSet2\": 4,\"ChallengeSet3\": 4,\"ChallengeSet4\": 4,\"ChallengeSet5\": 4,\"ChallengeSet6\": 4,\"ChallengeSet7\": 4,\"ChallengeSet8\": 4,\"ChallengeSet9\": 4,\"DrivatarPayout\": 4,\"LayerGroupPayout\": 4,\"LiveryPayout\": 4,\"PhotoDownloads\": 4,\"ReplayDownloads\": 4,\"TuningPayout\": 4}}}}}"
+     "Replacement": "{\"f\" :{\"baseData\" :{\"f\": {\"properties\": {\"f\": {\"ChallengeSet0\": 4,\"ChallengeSet1\": 4,\"ChallengeSet2\": 4,\"ChallengeSet3\": 4,\"ChallengeSet4\": 4,\"ChallengeSet5\": 4,\"ChallengeSet6\": 4,\"ChallengeSet7\": 4,\"ChallengeSet8\": 4,\"ChallengeSet9\": 4,\"DrivatarPayout\": 4,\"LayerGroupPayout\": 4,\"LiveryPayout\": 4,\"PhotoDownloads\": 4,\"ReplayDownloads\": 4,\"TuningPayout\": 4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21428,7 +21428,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DrivatarPayout\":4,\"LayerGroupPayout\":4,\"LiveryPayout\":4,\"PhotoDownloads\":4,\"ReplayDownloads\":4,\"TuningPayout\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DrivatarPayout\":4,\"LayerGroupPayout\":4,\"LiveryPayout\":4,\"PhotoDownloads\":4,\"ReplayDownloads\":4,\"TuningPayout\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21445,7 +21445,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21462,7 +21462,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21479,7 +21479,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21496,7 +21496,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21513,7 +21513,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21530,7 +21530,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21547,7 +21547,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21564,7 +21564,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21581,7 +21581,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21598,7 +21598,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21615,7 +21615,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21632,7 +21632,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CollectionTier\":4,\"NumCarsOwned\":4,\"Score\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21649,7 +21649,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21666,7 +21666,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21683,7 +21683,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21700,7 +21700,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21717,7 +21717,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21734,7 +21734,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21751,7 +21751,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21768,7 +21768,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21785,7 +21785,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21802,7 +21802,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21819,7 +21819,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21836,7 +21836,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21853,7 +21853,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"ChampionshipHardComplete\":4,\"ChampionshipIdComplete\":4,\"ChampionshipsCompleted\":4,\"SeriesCompleted\":4,\"ShowcaseEventsCompleted\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21870,7 +21870,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21887,7 +21887,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BeatRival\":4,\"CarDivisionId\":4,\"CarId\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CountryID\":4,\"EnvironmentId\":4,\"GameMode\":4,\"IsMultiplayer\":4,\"ManufacturerID\":4,\"NoAssistsUsed\":4,\"NumGoodDrafts\":4,\"NumGoodDrifts\":4,\"NumGoodPasses\":4,\"NumGoodTurns\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"TrackId\":4,\"TrackScenario\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BeatRival\":4,\"CarDivisionId\":4,\"CarId\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"CountryID\":4,\"EnvironmentId\":4,\"GameMode\":4,\"IsMultiplayer\":4,\"ManufacturerID\":4,\"NoAssistsUsed\":4,\"NumGoodDrafts\":4,\"NumGoodDrifts\":4,\"NumGoodPasses\":4,\"NumGoodTurns\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"TrackId\":4,\"TrackScenario\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21904,7 +21904,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"LayerGroupShares\":4,\"LiveryShares\":4,\"PhotoShares\":4,\"ReplayShares\":4,\"TuneShares\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"LayerGroupShares\":4,\"LiveryShares\":4,\"PhotoShares\":4,\"ReplayShares\":4,\"TuneShares\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21921,7 +21921,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"LayerGroupShares\":4,\"LiveryShares\":4,\"PhotoShares\":4,\"ReplayShares\":4,\"TuneShares\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"LayerGroupShares\":4,\"LiveryShares\":4,\"PhotoShares\":4,\"ReplayShares\":4,\"TuneShares\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21938,7 +21938,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"LayerGroupShares\":4,\"LiveryShares\":4,\"PhotoShares\":4,\"ReplayShares\":4,\"TuneShares\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"LayerGroupShares\":4,\"LiveryShares\":4,\"PhotoShares\":4,\"ReplayShares\":4,\"TuneShares\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21955,7 +21955,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"LayerGroupShares\":4,\"LiveryShares\":4,\"PhotoShares\":4,\"ReplayShares\":4,\"TuneShares\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"LayerGroupShares\":4,\"LiveryShares\":4,\"PhotoShares\":4,\"ReplayShares\":4,\"TuneShares\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21972,7 +21972,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -21989,7 +21989,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidChangeWeather\":4,\"GameMode\":4,\"IsMultiplayer\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidChangeWeather\":4,\"GameMode\":4,\"IsMultiplayer\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -22006,7 +22006,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidChangeWeather\":4,\"GameMode\":4,\"IsMultiplayer\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidChangeWeather\":4,\"GameMode\":4,\"IsMultiplayer\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -22023,7 +22023,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -22040,7 +22040,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CardId\":4,\"CardRarity\":4,\"CardType\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CardId\":4,\"CardRarity\":4,\"CardType\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -22057,7 +22057,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -22074,7 +22074,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -22091,7 +22091,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -22108,7 +22108,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -22125,7 +22125,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AllLegendaryModChallengesMet\":4,\"AllModTypes\":4,\"AssistABS\":4,\"AssistDamage\":4,\"AssistDrivingLine\":4,\"AssistFriction\":4,\"AssistRewind\":4,\"AssistSTM\":4,\"AssistSteering\":4,\"AssistSuperEasy\":4,\"AssistTCS\":4,\"AssistTransmission\":4,\"BaseBonusCreditsFromCards\":4,\"CameraId\":4,\"CarClassId\":4,\"CarCollectionTierId\":4,\"CarCollectionValue\":4,\"CarCountryId\":4,\"CarDivisionId\":4,\"CarDrivetrainId\":4,\"CarEnginePlacementId\":4,\"CarId\":4,\"CarRegionId\":4,\"CarYear\":4,\"Card1Id\":4,\"Card1Rarity\":4,\"Card1Type\":4,\"Card2Id\":4,\"Card2Rarity\":4,\"Card2Type\":4,\"Card3Id\":4,\"Card3Rarity\":4,\"Card3Type\":4,\"CardsUsed\":4,\"CareerChampionshipId\":4,\"CareerRaceId\":4,\"CareerSeriesId\":4,\"CarsPassed\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"DidMarshall\":4,\"DidSpectate\":4,\"DifficultyLevelId\":4,\"DistanceDriftedMeters\":4,\"DistanceDrivenMeters\":4,\"DistanceLedMeters\":4,\"DriverLevel\":4,\"EndCondition\":4,\"EnvironmentId\":4,\"FamilyBodyId\":4,\"FamilyModeId\":4,\"Finished\":4,\"GameMode\":4,\"GameTypePreset\":4,\"HadQuickstops\":4,\"HopperCategoryId\":4,\"HopperId\":4,\"HopperIsDivision\":4,\"IsMultiplayer\":4,\"ManufacturerId\":4,\"NoAssistsUsed\":4,\"NumPerfectDrafts\":4,\"NumPerfectDrifts\":4,\"NumPerfectPasses\":4,\"NumPerfectTurns\":4,\"NumberOfOpponents\":4,\"Place\":4,\"RaceLength\":4,\"RivalEventId\":4,\"ScoringType\":4,\"ShowcaseEventId\":4,\"StartType\":4,\"StartedLast\":4,\"TrackCountryId\":4,\"TrackId\":4,\"TrackLength\":4,\"TrackRegionId\":4,\"TrackScenario\":4,\"UsedAssists\":4,\"UserLevel\":4,\"WeatherConditionId\":4,\"WeatherConditionsSeen\":4}},\"measurements\":{\"f\":{\"BestLapScore\":6,\"CreditMultiplierFromCards\":6,\"TimeInSeconds\":6,\"TopSpeed\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -22142,7 +22142,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CarId\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"HighestBid\":4}}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"CarId\":4,\"ChallengeSet0\":4,\"ChallengeSet1\":4,\"ChallengeSet2\":4,\"ChallengeSet3\":4,\"ChallengeSet4\":4,\"ChallengeSet5\":4,\"ChallengeSet6\":4,\"ChallengeSet7\":4,\"ChallengeSet8\":4,\"ChallengeSet9\":4,\"HighestBid\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -23715,7 +23715,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"EventId\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"EventId\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -23732,7 +23732,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"TotalUpgradesAllSites\":4,\"Track\":4,\"UpgradeCount\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"TotalUpgradesAllSites\":4,\"Track\":4,\"UpgradeCount\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -23749,7 +23749,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"IsSwap\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"IsSwap\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -23766,7 +23766,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -23783,7 +23783,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -23800,7 +23800,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4,\"UnlockCount\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4,\"UnlockCount\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -23817,7 +23817,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -23834,12 +23834,12 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"TotalUpgradesAllSites\":4,\"Track\":4,\"UpgradeCount\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"TotalUpgradesAllSites\":4,\"Track\":4,\"UpgradeCount\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEDATA",
-     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FestivalSiteUpgraded\",\"serviceConfigId\":\"19020100-9575-4c2b-9916-3d664ce1dfab\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"1289871275\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"BuildNum\":156858,\"SiteName\":\"ByronBay\",\"TotalUpgradesAllSites\":4,\"Track\":552,\"UpgradeCount\":4,}}}"
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FestivalSiteUpgraded\",\"serviceConfigId\":\"19020100-9575-4c2b-9916-3d664ce1dfab\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"1289871275\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"BuildNum\":156858,\"SiteName\":\"ByronBay\",\"TotalUpgradesAllSites\":4,\"Track\":552,\"UpgradeCount\":4}}}"
     }
    },
    "30": {
@@ -23851,12 +23851,12 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"TotalUpgradesAllSites\":4,\"Track\":4,\"UpgradeCount\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"TotalUpgradesAllSites\":4,\"Track\":4,\"UpgradeCount\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEDATA",
-     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FestivalSiteUpgraded\",\"serviceConfigId\":\"19020100-9575-4c2b-9916-3d664ce1dfab\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"1289871275\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"BuildNum\":156858,\"SiteName\":\"SurfersParadise\",\"TotalUpgradesAllSites\":0,\"Track\":552,\"UpgradeCount\":1,}}}"
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FestivalSiteUpgraded\",\"serviceConfigId\":\"19020100-9575-4c2b-9916-3d664ce1dfab\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"1289871275\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"BuildNum\":156858,\"SiteName\":\"SurfersParadise\",\"TotalUpgradesAllSites\":0,\"Track\":552,\"UpgradeCount\":1}}}"
     }
    },
    "31": {
@@ -23868,12 +23868,12 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"TotalUpgradesAllSites\":4,\"Track\":4,\"UpgradeCount\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"TotalUpgradesAllSites\":4,\"Track\":4,\"UpgradeCount\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEDATA",
-     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FestivalSiteUpgraded\",\"serviceConfigId\":\"19020100-9575-4c2b-9916-3d664ce1dfab\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"1289871275\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"BuildNum\":156858,\"SiteName\":\"SurfersParadise\",\"TotalUpgradesAllSites\":0,\"Track\":552,\"UpgradeCount\":1,}}}"
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"name\":\"FestivalSiteUpgraded\",\"serviceConfigId\":\"19020100-9575-4c2b-9916-3d664ce1dfab\",\"playerSessionId\":\"11111111-1111-1111-1111-111111111111\",\"titleId\":\"1289871275\",\"userId\":\"REPLACEXUID\",\"ver\":1,\"properties\":{\"BuildNum\":156858,\"SiteName\":\"SurfersParadise\",\"TotalUpgradesAllSites\":0,\"Track\":552,\"UpgradeCount\":1}}}"
     }
    },
    "32": {
@@ -23885,7 +23885,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"EventId\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"EventId\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -23902,7 +23902,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarBucket\":4,\"ManufacturerId\":4,\"ModelId\":4,\"PlayerCount\":4,\"Track\":4}}}}},\"measurements\":{\"f\":{\"Distance\":6,\"DistanceDelta\":6}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarBucket\":4,\"ManufacturerId\":4,\"ModelId\":4,\"PlayerCount\":4,\"Track\":4}}}}},\"measurements\":{\"f\":{\"Distance\":6,\"DistanceDelta\":6}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -23919,7 +23919,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"TotalSmashed\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"TotalSmashed\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -23936,7 +23936,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Amount\":4,\"BuildNum\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Amount\":4,\"BuildNum\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -23953,7 +23953,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"IsConsumable\":4,\"PerkId\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"IsConsumable\":4,\"PerkId\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -23970,7 +23970,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarBaseCost\":4,\"CarBucket\":4,\"CarClass\":4,\"CarClassStock\":4,\"CarMeetId\":4,\"CoopRace\":4,\"CreditReward\":4,\"DifficultyLevelId\":4,\"ExitStatusId\":4,\"GameplayModeId\":4,\"InputDeviceType\":4,\"IsPlaygroundEvent\":4,\"IsRivals\":4,\"IsTeamEvent\":4,\"ManufacturerId\":4,\"Place\":4,\"RaceMode\":4,\"RouteId\":4,\"SectionId\":4,\"TeamPlace\":4,\"Track\":4,\"VehicleId\":4,\"Wet\":4}},\"measurements\":{\"f\":{\"FramesPerSecond\":6,\"TimeInSeconds\":6}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarBaseCost\":4,\"CarBucket\":4,\"CarClass\":4,\"CarClassStock\":4,\"CarMeetId\":4,\"CoopRace\":4,\"CreditReward\":4,\"DifficultyLevelId\":4,\"ExitStatusId\":4,\"GameplayModeId\":4,\"InputDeviceType\":4,\"IsPlaygroundEvent\":4,\"IsRivals\":4,\"IsTeamEvent\":4,\"ManufacturerId\":4,\"Place\":4,\"RaceMode\":4,\"RouteId\":4,\"SectionId\":4,\"TeamPlace\":4,\"Track\":4,\"VehicleId\":4,\"Wet\":4}},\"measurements\":{\"f\":{\"FramesPerSecond\":6,\"TimeInSeconds\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -23987,7 +23987,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarBaseCost\":4,\"CarBucket\":4,\"CarClass\":4,\"CarClassStock\":4,\"CarMeetId\":4,\"CoopRace\":4,\"CreditReward\":4,\"DifficultyLevelId\":4,\"ExitStatusId\":4,\"GameplayModeId\":4,\"InputDeviceType\":4,\"IsPlaygroundEvent\":4,\"IsRivals\":4,\"IsTeamEvent\":4,\"ManufacturerId\":4,\"Place\":4,\"RaceMode\":4,\"RouteId\":4,\"SectionId\":4,\"TeamPlace\":4,\"Track\":4,\"VehicleId\":4,\"Wet\":4}},\"measurements\":{\"f\":{\"FramesPerSecond\":6,\"TimeInSeconds\":6}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarBaseCost\":4,\"CarBucket\":4,\"CarClass\":4,\"CarClassStock\":4,\"CarMeetId\":4,\"CoopRace\":4,\"CreditReward\":4,\"DifficultyLevelId\":4,\"ExitStatusId\":4,\"GameplayModeId\":4,\"InputDeviceType\":4,\"IsPlaygroundEvent\":4,\"IsRivals\":4,\"IsTeamEvent\":4,\"ManufacturerId\":4,\"Place\":4,\"RaceMode\":4,\"RouteId\":4,\"SectionId\":4,\"TeamPlace\":4,\"Track\":4,\"VehicleId\":4,\"Wet\":4}},\"measurements\":{\"f\":{\"FramesPerSecond\":6,\"TimeInSeconds\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24004,7 +24004,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarBaseCost\":4,\"CarBucket\":4,\"CarClass\":4,\"CarClassStock\":4,\"CarMeetId\":4,\"CoopRace\":4,\"CreditReward\":4,\"DifficultyLevelId\":4,\"ExitStatusId\":4,\"GameplayModeId\":4,\"InputDeviceType\":4,\"IsPlaygroundEvent\":4,\"IsRivals\":4,\"IsTeamEvent\":4,\"ManufacturerId\":4,\"Place\":4,\"RaceMode\":4,\"RouteId\":4,\"SectionId\":4,\"TeamPlace\":4,\"Track\":4,\"VehicleId\":4,\"Wet\":4}},\"measurements\":{\"f\":{\"FramesPerSecond\":6,\"TimeInSeconds\":6}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarBaseCost\":4,\"CarBucket\":4,\"CarClass\":4,\"CarClassStock\":4,\"CarMeetId\":4,\"CoopRace\":4,\"CreditReward\":4,\"DifficultyLevelId\":4,\"ExitStatusId\":4,\"GameplayModeId\":4,\"InputDeviceType\":4,\"IsPlaygroundEvent\":4,\"IsRivals\":4,\"IsTeamEvent\":4,\"ManufacturerId\":4,\"Place\":4,\"RaceMode\":4,\"RouteId\":4,\"SectionId\":4,\"TeamPlace\":4,\"Track\":4,\"VehicleId\":4,\"Wet\":4}},\"measurements\":{\"f\":{\"FramesPerSecond\":6,\"TimeInSeconds\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24021,7 +24021,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarBaseCost\":4,\"CarBucket\":4,\"CarClass\":4,\"CarClassStock\":4,\"CarMeetId\":4,\"CoopRace\":4,\"CreditReward\":4,\"DifficultyLevelId\":4,\"ExitStatusId\":4,\"GameplayModeId\":4,\"InputDeviceType\":4,\"IsPlaygroundEvent\":4,\"IsRivals\":4,\"IsTeamEvent\":4,\"ManufacturerId\":4,\"Place\":4,\"RaceMode\":4,\"RouteId\":4,\"SectionId\":4,\"TeamPlace\":4,\"Track\":4,\"VehicleId\":4,\"Wet\":4}},\"measurements\":{\"f\":{\"FramesPerSecond\":6,\"TimeInSeconds\":6}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarBaseCost\":4,\"CarBucket\":4,\"CarClass\":4,\"CarClassStock\":4,\"CarMeetId\":4,\"CoopRace\":4,\"CreditReward\":4,\"DifficultyLevelId\":4,\"ExitStatusId\":4,\"GameplayModeId\":4,\"InputDeviceType\":4,\"IsPlaygroundEvent\":4,\"IsRivals\":4,\"IsTeamEvent\":4,\"ManufacturerId\":4,\"Place\":4,\"RaceMode\":4,\"RouteId\":4,\"SectionId\":4,\"TeamPlace\":4,\"Track\":4,\"VehicleId\":4,\"Wet\":4}},\"measurements\":{\"f\":{\"FramesPerSecond\":6,\"TimeInSeconds\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24038,7 +24038,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4,\"UniqueCarsCaptured\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4,\"UniqueCarsCaptured\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24055,7 +24055,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarId\":4,\"IsHorizonEdition\":4,\"NumCarsInGarage\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarId\":4,\"IsHorizonEdition\":4,\"NumCarsInGarage\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24072,7 +24072,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24089,7 +24089,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Bronze\":4,\"BronzeOrBetter\":4,\"Gold\":4,\"GoldOrBetter\":4,\"Silver\":4,\"SilverOrBetter\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Bronze\":4,\"BronzeOrBetter\":4,\"Gold\":4,\"GoldOrBetter\":4,\"Silver\":4,\"SilverOrBetter\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24106,7 +24106,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"TotalSeen\":4,\"Track\":4,\"VehicleId\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"TotalSeen\":4,\"Track\":4,\"VehicleId\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24123,7 +24123,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Delta\":4,\"Total\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Delta\":4,\"Total\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24140,7 +24140,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24157,7 +24157,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24174,7 +24174,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24191,7 +24191,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"TotalSmashed\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"TotalSmashed\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24208,7 +24208,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Amount\":4,\"BuildNum\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Amount\":4,\"BuildNum\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24225,7 +24225,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarBaseCost\":4,\"CarBucket\":4,\"CarClass\":4,\"CarClassStock\":4,\"CarMeetId\":4,\"CoopRace\":4,\"CreditReward\":4,\"DifficultyLevelId\":4,\"ExitStatusId\":4,\"GameplayModeId\":4,\"InputDeviceType\":4,\"IsPlaygroundEvent\":4,\"IsRivals\":4,\"IsTeamEvent\":4,\"ManufacturerId\":4,\"Place\":4,\"RaceMode\":4,\"RouteId\":4,\"SectionId\":4,\"TeamPlace\":4,\"Track\":4,\"VehicleId\":4,\"Wet\":4}},\"measurements\":{\"f\":{\"FramesPerSecond\":6,\"TimeInSeconds\":6}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarBaseCost\":4,\"CarBucket\":4,\"CarClass\":4,\"CarClassStock\":4,\"CarMeetId\":4,\"CoopRace\":4,\"CreditReward\":4,\"DifficultyLevelId\":4,\"ExitStatusId\":4,\"GameplayModeId\":4,\"InputDeviceType\":4,\"IsPlaygroundEvent\":4,\"IsRivals\":4,\"IsTeamEvent\":4,\"ManufacturerId\":4,\"Place\":4,\"RaceMode\":4,\"RouteId\":4,\"SectionId\":4,\"TeamPlace\":4,\"Track\":4,\"VehicleId\":4,\"Wet\":4}},\"measurements\":{\"f\":{\"FramesPerSecond\":6,\"TimeInSeconds\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24242,7 +24242,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24259,7 +24259,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24276,7 +24276,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Bronze\":4,\"BronzeOrBetter\":4,\"Gold\":4,\"GoldOrBetter\":4,\"Silver\":4,\"SilverOrBetter\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"Bronze\":4,\"BronzeOrBetter\":4,\"Gold\":4,\"GoldOrBetter\":4,\"Silver\":4,\"SilverOrBetter\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24293,7 +24293,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":0,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":0,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24310,7 +24310,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24327,7 +24327,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24344,7 +24344,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24361,7 +24361,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24378,7 +24378,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24395,7 +24395,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24412,7 +24412,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BarnFindsRestored\":4,\"BonusBoardsSmashed\":4,\"BucketListsCompleted\":4,\"ChampionshipsCompleted\":4,\"IslandStarsEarnt\":4,\"RaceEventsCompleted\":4,\"RoadsDriven\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24429,7 +24429,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AustralianCarsOnly\":4,\"BuildNum\":4,\"CoopSession\":4,\"IsBlueprint\":4,\"NumEvents\":4,\"Place\":4,\"PlayerCarClass\":4,\"PlayerCarId\":4,\"PlayerCarManufacturerId\":4,\"PlayerIsAuthor\":4,\"TotalMeters\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"AustralianCarsOnly\":4,\"BuildNum\":4,\"CoopSession\":4,\"IsBlueprint\":4,\"NumEvents\":4,\"Place\":4,\"PlayerCarClass\":4,\"PlayerCarId\":4,\"PlayerCarManufacturerId\":4,\"PlayerIsAuthor\":4,\"TotalMeters\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24446,7 +24446,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BeatenRival\":4,\"BuildNum\":4,\"CarBaseCost\":4,\"CarClass\":4,\"CarId\":4,\"CoopSession\":4,\"ManufacturerId\":4,\"Track\":4}},\"measurements\":{\"f\":{\"MassKG\":6,\"Score\":6}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BeatenRival\":4,\"BuildNum\":4,\"CarBaseCost\":4,\"CarClass\":4,\"CarId\":4,\"CoopSession\":4,\"ManufacturerId\":4,\"Track\":4}},\"measurements\":{\"f\":{\"MassKG\":6,\"Score\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24463,7 +24463,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BeatenRival\":4,\"BuildNum\":4,\"CarBaseCost\":4,\"CarClass\":4,\"CarId\":4,\"CoopSession\":4,\"ManufacturerId\":4,\"Track\":4}},\"measurements\":{\"f\":{\"MassKG\":6,\"Score\":6}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BeatenRival\":4,\"BuildNum\":4,\"CarBaseCost\":4,\"CarClass\":4,\"CarId\":4,\"CoopSession\":4,\"ManufacturerId\":4,\"Track\":4}},\"measurements\":{\"f\":{\"MassKG\":6,\"Score\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24480,7 +24480,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BeatenRival\":4,\"BuildNum\":4,\"CarBaseCost\":4,\"CarClass\":4,\"CarId\":4,\"CoopSession\":4,\"ManufacturerId\":4,\"Track\":4}},\"measurements\":{\"f\":{\"MassKG\":6,\"Score\":6}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BeatenRival\":4,\"BuildNum\":4,\"CarBaseCost\":4,\"CarClass\":4,\"CarId\":4,\"CoopSession\":4,\"ManufacturerId\":4,\"Track\":4}},\"measurements\":{\"f\":{\"MassKG\":6,\"Score\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24497,7 +24497,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarClass\":4,\"ChampionshipID\":4,\"DestinationID\":4,\"DrivatarCollisions\":4,\"FinishPos\":4,\"GainedCredits\":4,\"GainedXP\":4,\"ModelID\":4,\"Online\":4,\"PlayerCollisions\":4,\"RouteID\":4,\"SessionLeader\":4,\"Track\":4,\"WorldCollisions\":4,\"Wristband\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarClass\":4,\"ChampionshipID\":4,\"DestinationID\":4,\"DrivatarCollisions\":4,\"FinishPos\":4,\"GainedCredits\":4,\"GainedXP\":4,\"ModelID\":4,\"Online\":4,\"PlayerCollisions\":4,\"RouteID\":4,\"SessionLeader\":4,\"Track\":4,\"WorldCollisions\":4,\"Wristband\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24514,7 +24514,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BeatenRival\":4,\"BuildNum\":4,\"CarBaseCost\":4,\"CarClass\":4,\"CarId\":4,\"CoopSession\":4,\"ManufacturerId\":4,\"Track\":4}},\"measurements\":{\"f\":{\"MassKG\":6,\"Score\":6}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BeatenRival\":4,\"BuildNum\":4,\"CarBaseCost\":4,\"CarClass\":4,\"CarId\":4,\"CoopSession\":4,\"ManufacturerId\":4,\"Track\":4}},\"measurements\":{\"f\":{\"MassKG\":6,\"Score\":6}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24531,7 +24531,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Gradation\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Gradation\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24548,7 +24548,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarBucket\":4,\"HasHotWheelsGrade\":4,\"IsSkillSong\":4,\"NumChainedSkills\":4,\"Payout\":4,\"PlayerCarId\":4,\"PlayerCarManufacturerId\":4,\"Track\":4}}},\"measurements\":{\"f\":{\"ChainTimer\":6,\"Multiplier\":6}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarBucket\":4,\"HasHotWheelsGrade\":4,\"IsSkillSong\":4,\"NumChainedSkills\":4,\"Payout\":4,\"PlayerCarId\":4,\"PlayerCarManufacturerId\":4,\"Track\":4}}},\"measurements\":{\"f\":{\"ChainTimer\":6,\"Multiplier\":6}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24565,7 +24565,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Gradation\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Gradation\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24582,7 +24582,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Gradation\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Gradation\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24599,7 +24599,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Gradation\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Gradation\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24616,7 +24616,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Gradation\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Gradation\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -24633,7 +24633,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Gradation\":4,\"Track\":4}}}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"BuildNum\":4,\"CarClass\":4,\"CarId\":4,\"Combo\":4,\"Gradation\":4,\"Track\":4}}}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36095,7 +36095,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level1\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level1\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36112,7 +36112,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level5\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level5\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36129,7 +36129,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level10\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level10\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36146,7 +36146,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level15\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level15\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36163,7 +36163,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level20\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level20\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36180,7 +36180,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level25\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level25\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36197,7 +36197,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level30\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level30\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36214,7 +36214,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level35\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level35\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36231,7 +36231,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level40\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level40\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36248,7 +36248,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level45\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level45\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36265,7 +36265,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level49\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level49\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36282,7 +36282,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"kickblocks\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"kickblocks\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36299,7 +36299,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"teleport\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"teleport\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36316,7 +36316,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"collectables\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"collectables\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36333,7 +36333,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"teleport\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"teleport\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36350,7 +36350,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"teleport\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"teleport\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36367,7 +36367,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"kickblocks\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"kickblocks\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36384,7 +36384,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"kickblocks\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"kickblocks\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36401,7 +36401,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level50\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level50\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36418,7 +36418,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level55\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level55\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36435,7 +36435,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level60\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level60\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36452,7 +36452,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level65\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level65\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36469,7 +36469,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level70\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level70\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36486,7 +36486,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level75\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level75\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36503,7 +36503,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level80\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level80\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36520,7 +36520,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level85\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level85\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36537,7 +36537,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level90\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level90\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36554,7 +36554,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level91\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level91\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36571,7 +36571,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level92\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level92\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36588,7 +36588,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level93\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level93\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36605,7 +36605,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level94\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level94\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36622,7 +36622,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level95\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level95\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36639,7 +36639,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level96\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level96\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36656,7 +36656,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level97\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level97\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36673,7 +36673,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level98\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level98\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36690,7 +36690,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level99\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level99\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
@@ -36707,7 +36707,7 @@
     "MetaDataReplacement": {
      "ReplacementType": "Replace",
      "Target": "REPLACEMETADATA",
-     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level100\":4}},\"ver\":2}}"
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"properties\":{\"f\":{\"level100\":4}},\"ver\":2}}}}"
     },
     "DataReplacement": {
      "ReplacementType": "Replace",
