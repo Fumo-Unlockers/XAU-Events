@@ -228761,6 +228761,1337 @@
    }
   }
  },
+ "530462567": {
+  "FullySupported": true,
+  "Achievements": {
+   "2": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"LilacandGooseberries\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "3": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"AFriendinNeed\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "4": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"ChampionOfBeauclair\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "5": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"AllIn\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "6": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"ArmedandDangerous\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "7": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"AshestoAshes\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "8": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Bombardier\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "9": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Bookworm\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "10": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"BrawlMaster\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "11": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Brawler\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "12": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"ButcherofBlaviken\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "13": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Thirst\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "14": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Finesse\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "15": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"CardCollector\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "16": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"TheCompletePicture\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "17": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Goliath\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "18": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Dendrologist\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "19": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"ReadyToRoll\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "20": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"LikeAVirgin\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "21": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"EnvironmentallyUnfriendly\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "22": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"FundamentalsFirst\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "23": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"FamilyCounselor\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "24": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"FastandFurious\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "25": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"FearlessVampireSlayer\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "26": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"FiendorFoe\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "27": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"FireintheHole\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "28": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"FistoftheSouthStar\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "29": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"FriendsWithBenefits\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "30": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"FullCrew\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "31": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"GeraltandFriends\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "32": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"GeraltTheProfessional\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "33": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Globetrotter\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "34": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"GwentMaster\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "35": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"HastaLaVista\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "36": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"HumptyDumpty\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "37": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"GotToHaveThemAll\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "38": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"LatestFashion\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "39": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"ToadPrince\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "40": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"KaerMorhenTrained\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "41": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"KilledIt\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "42": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Kingmaker\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "43": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"BeauclairMostWanted\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "44": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"HeroOfBeauclair\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "45": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"PartyAnimal\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "46": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"BreakingBad\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "47": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"MasterMarksman\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "48": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"WantedDeadOrBovine\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "49": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Munchkin\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "50": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"TrialofGrasses\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "51": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Necromancer\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "52": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Overkill\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "53": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"HeartsOfStone\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "54": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"SomethingEndsEasy\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "55": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"PestControl\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "56": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"HomeSweetHome\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "57": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"PowerOverwhelming\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "58": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Slide\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "59": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"SomethingEndsNormal\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "60": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"FeatherStrongerThanSword\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "61": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Auctioneer\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "62": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Shrieker\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "63": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"SomethingMore\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "64": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"ThatIstheEvilestThing\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "65": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"TheDopplerEffect\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "66": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"MyEnemysEnemy\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "67": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"BloodAndWine\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "68": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"TheKingisDead\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "69": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"BeauclairWelcomeTo\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "70": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"TripleThreat\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "71": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"TurnedEveryStone\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "72": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"SomethingEndsHard\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "73": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"SchoolOfTheMutant\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "74": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"WhatWasThat\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "75": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"KillEthereals\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "76": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"DivineWhip\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "77": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"WoodlandSpirit\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "78": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"Xenonaut\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   },
+   "79": {
+    "EventReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEEVENT",
+     "Replacement": "Microsoft.XboxLive.T530462567.W3HeroActionAchievementUnlock"
+    },
+    "MetaDataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEMETADATA",
+     "Replacement": "{\"f\":{\"baseData\":{\"f\":{\"ver\":2}}},\"privTags\":33554432,\"policies\":0}"
+    },
+    "DataReplacement": {
+     "ReplacementType": "Replace",
+     "Target": "REPLACEDATA",
+     "Replacement": "{\"baseType\":\"Microsoft.XboxLive.InGame\",\"baseData\":{\"measurements\":{},\"name\":\"W3HeroActionAchievementUnlock\",\"playerSessionId\":\"00000000-0000-0000-0000-000000000000\",\"properties\":{\"Achievement\":\"AssassinofKings\"},\"serviceConfigId\":\"644d0100-530a-4159-848f-1c8b1f9e3767\",\"titleId\":530462567,\"userId\":\"REPLACEXUID\",\"ver\":1}}"
+    }
+   }
+  }
+ },
  "895890707": {
   "FullySupported": true,
   "Achievements": {
@@ -242500,6 +243831,7 @@
   702634063,
   1375399089,
   1799887933,
+  530462567,
   895890707,
   401781184,
   391356720,
